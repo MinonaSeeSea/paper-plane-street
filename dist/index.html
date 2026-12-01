@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#140e24" />
+    <meta name="description" content="把纸飞机掷过美食夜市，送到对面的小桌上。" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>纸飞机过街</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script type="module" crossorigin src="./assets/index-LtxFo2Me.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cv6iUiYj.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+      <header>
+        <div class="titles">
+          <h1>纸飞机过街</h1>
+          <p id="wind"></p>
+          <p id="hint">按住屏幕，往对面划出去</p>
+        </div>
+        <button id="mute" type="button" aria-pressed="false">静音</button>
+      </header>
+      <div id="bubble" hidden aria-live="polite">
+        <p id="line"></p>
+        <p id="sub" hidden></p>
+      </div>
+      <button id="again" type="button" hidden>再来一局</button>
+      <div id="safe" aria-hidden="true"></div>
+      <div id="rotate" hidden>
+        <div class="card">
+          <h2>请把手机横过来</h2>
+          <p>转到横屏再掷纸飞机，美食才不会挤在一起。</p>
+        </div>
+      </div>
+      <div id="overlay">
+        <div class="card">
+          <h2>纸飞机过街</h2>
+          <p id="overlay-text">夜市正在出摊…</p>
+          <button id="retry" type="button" hidden>再试一次</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
